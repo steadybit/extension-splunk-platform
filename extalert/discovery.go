@@ -54,8 +54,8 @@ func (d *alertDiscovery) Describe() discovery_kit_api.DiscoveryDescription {
 func (d *alertDiscovery) DescribeTarget() discovery_kit_api.TargetDescription {
 	return discovery_kit_api.TargetDescription{
 		Id:       TargetType,
-		Label:    discovery_kit_api.PluralLabel{One: "Splunk Alert", Other: "Splunk Alerts"},
-		Category: new("monitoring"),
+		Label:    discovery_kit_api.PluralLabel{One: "Splunk alert", Other: "Splunk alerts"},
+		Category: new("Monitoring"),
 		Version:  extbuild.GetSemverVersionStringOrUnknown(),
 		Icon:     new(targetIcon),
 		Table: discovery_kit_api.Table{
@@ -105,8 +105,8 @@ func (d *alertDiscovery) DescribeAttributes() []discovery_kit_api.AttributeDescr
 		{
 			Attribute: attributeUrl,
 			Label: discovery_kit_api.PluralLabel{
-				One:   "Fired Alert Url",
-				Other: "Fired Alert Urls",
+				One:   "Fired alert URL",
+				Other: "Fired alert URLs",
 			},
 		},
 	}

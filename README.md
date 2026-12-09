@@ -74,7 +74,7 @@ helm upgrade steadybit-extension-splunk-platform \
     steadybit-extension-splunk-platform/steadybit-extension-splunk-platform
 ```
 
-### Linux Package
+### Linux package
 
 Please use our [agent-linux.sh script](https://docs.steadybit.com/install-and-configure/install-agent/install-on-linux-hosts)
 to install the extension on your Linux machine. The script will download the latest version of the extension and install
@@ -127,7 +127,7 @@ extraEnv:
 ```
 
 
-## Version and Revision
+## Version and revision
 
 The version and revision of the extension:
 
