@@ -106,7 +106,7 @@ func TestAlertCheckAction_checkFiredAlerts_atLeastOnce_expectFired_noAlertPresen
 	require.NoError(t, err)
 	require.True(t, result.Completed)
 	require.NotNil(t, result.Error)
-	require.Contains(t, result.Error.Title, `Alert "Alert Name" should have been fired but was not.`)
+	require.Contains(t, result.Error.Title, `Alert "Alert Name" should have been fired but was not`)
 }
 
 func TestAlertCheckAction_checkFiredAlerts_atLeastOnce_expectFired_withAlert_running(t *testing.T) {
@@ -274,7 +274,7 @@ func TestAlertCheckAction_checkFiredAlerts_allTheTime_expectFired_noAlertPresent
 	require.NoError(t, err)
 	require.False(t, result.Completed)
 	require.NotNil(t, result.Error)
-	require.Contains(t, result.Error.Title, `Alert "Alert Name" should have been fired all the time but was not.`)
+	require.Contains(t, result.Error.Title, `Alert "Alert Name" should have been fired all the time but was not`)
 }
 
 func TestAlertCheckAction_checkFiredAlerts_allTheTime_failAtEnd(t *testing.T) {
@@ -305,7 +305,7 @@ func TestAlertCheckAction_checkFiredAlerts_allTheTime_failAtEnd(t *testing.T) {
 	require.NoError(t, err)
 	require.True(t, result.Completed)
 	require.NotNil(t, result.Error)
-	require.Contains(t, result.Error.Title, `should have been fired all the time but was not.`)
+	require.Contains(t, result.Error.Title, `should have been fired all the time but was not`)
 }
 
 func TestAlertCheckAction_checkFiredAlerts_allTheTime_expectFired_noAlertPresent_completed(t *testing.T) {
@@ -328,7 +328,7 @@ func TestAlertCheckAction_checkFiredAlerts_allTheTime_expectFired_noAlertPresent
 	require.NoError(t, err)
 	require.True(t, result.Completed)
 	require.NotNil(t, result.Error)
-	require.Contains(t, result.Error.Title, `Alert "Alert Name" should have been fired all the time but was not.`)
+	require.Contains(t, result.Error.Title, `Alert "Alert Name" should have been fired all the time but was not`)
 }
 
 func TestAlertCheckAction_checkFiredAlerts_allTheTime_expectFired_withAlert_running(t *testing.T) {

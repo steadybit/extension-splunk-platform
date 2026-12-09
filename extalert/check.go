@@ -147,7 +147,7 @@ func (a *AlertCheckAction) Describe() action_kit_api.ActionDescription {
 		Widgets: new([]action_kit_api.Widget{
 			action_kit_api.StateOverTimeWidget{
 				Type:  action_kit_api.ComSteadybitWidgetStateOverTime,
-				Title: "Alert State",
+				Title: "Alert state",
 				Identity: action_kit_api.StateOverTimeWidgetIdentityConfig{
 					From: metricId,
 				},
@@ -290,14 +290,14 @@ func checkAllTheTime(state *AlertCheckState, firedAlerts []Entry) *action_kit_ap
 	if state.ExpectedState == alertNotFired && len(firedAlerts) > 0 {
 		triggerTime := time.Unix(firedAlerts[0].Content.TriggerTime, 0).UTC().Format(time.RFC3339)
 		return new(action_kit_api.ActionKitError{
-			Title:  fmt.Sprintf("Alert %q should not have been fired but was at %s.", state.Name, triggerTime),
+			Title:  fmt.Sprintf("Alert %q should not have been fired but was at %s", state.Name, triggerTime),
 			Status: extutil.Ptr(action_kit_api.Failed),
 		})
 	}
 
 	if state.ExpectedState == alertFired && len(firedAlerts) == 0 {
 		return new(action_kit_api.ActionKitError{
-			Title:  fmt.Sprintf("Alert %q should have been fired all the time but was not.", state.Name),
+			Title:  fmt.Sprintf("Alert %q should have been fired all the time but was not", state.Name),
 			Status: extutil.Ptr(action_kit_api.Failed),
 		})
 	}
@@ -319,9 +319,9 @@ func checkAtLeastOnce(state *AlertCheckState, completed bool, firedAlerts []Entr
 		var title string
 		if state.ExpectedState == alertNotFired {
 			triggerTime := time.Unix(state.TriggerTime, 0).UTC().Format(time.RFC3339)
-			title = fmt.Sprintf("Alert %q should not have been fired but was at %s.", state.Name, triggerTime)
+			title = fmt.Sprintf("Alert %q should not have been fired but was at %s", state.Name, triggerTime)
 		} else {
-			title = fmt.Sprintf("Alert %q should have been fired but was not.", state.Name)
+			title = fmt.Sprintf("Alert %q should have been fired but was not", state.Name)
 		}
 		return new(action_kit_api.ActionKitError{
 			Title:  title,
