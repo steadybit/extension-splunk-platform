@@ -65,7 +65,7 @@ func (a *AlertCheckAction) NewEmptyState() AlertCheckState {
 func (a *AlertCheckAction) Describe() action_kit_api.ActionDescription {
 	return action_kit_api.ActionDescription{
 		Id:          fmt.Sprintf("%s.check", TargetType),
-		Label:       "Alert Status",
+		Label:       "Alert status",
 		Description: "Check the status of an alert.",
 		Version:     extbuild.GetSemverVersionStringOrUnknown(),
 		Icon:        new(targetIcon),
@@ -94,7 +94,7 @@ func (a *AlertCheckAction) Describe() action_kit_api.ActionDescription {
 			},
 			{
 				Name:         "checkNewAlertsOnly",
-				Label:        "New Alerts Only",
+				Label:        "New alerts only",
 				Description:  new("Only check events fired after the start of the experiment."),
 				Type:         action_kit_api.ActionParameterTypeBoolean,
 				DefaultValue: new("false"),
@@ -102,7 +102,7 @@ func (a *AlertCheckAction) Describe() action_kit_api.ActionDescription {
 			},
 			{
 				Name:         "expectedState",
-				Label:        "Expected State",
+				Label:        "Expected state",
 				Type:         action_kit_api.ActionParameterTypeString,
 				DefaultValue: new(alertFired),
 				Options: new([]action_kit_api.ParameterOption{
@@ -119,7 +119,7 @@ func (a *AlertCheckAction) Describe() action_kit_api.ActionDescription {
 			},
 			{
 				Name:         "stateCheckMode",
-				Label:        "State Check Mode",
+				Label:        "State check mode",
 				Description:  new("How often should the observed state match the expectation?"),
 				Type:         action_kit_api.ActionParameterTypeString,
 				DefaultValue: new(stateCheckModeAtLeastOnce),
@@ -339,13 +339,13 @@ func toMetrics(alertName string, firedAlerts []Entry, now time.Time) []action_ki
 
 	if len(firedAlerts) > 0 {
 		triggerTime = time.Unix(firedAlerts[0].Content.TriggerTime, 0).UTC().Format(time.RFC3339)
-		tooltip = fmt.Sprintf("Splunk Alert %q fired at %s", alertName, triggerTime)
+		tooltip = fmt.Sprintf("Splunk alert %q fired at %s", alertName, triggerTime)
 		state = "success"
 	}
 
 	return []action_kit_api.Metric{
 		{
-			Name: new(fmt.Sprintf("Splunk Alert %s", alertName)),
+			Name: new(fmt.Sprintf("Splunk alert %s", alertName)),
 			Metric: map[string]string{
 				metricId:          alertName,
 				metricLabel:       alertName,
