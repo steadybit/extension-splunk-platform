@@ -7,7 +7,7 @@ Learn about the capabilities of this extension in our [Reliability Hub](https://
 
 ## Prerequisites
 
-The extension supports Splunk token based authentication. Please follow the instructions on the Splunk documentation page
+The extension supports Splunk token based authentication. Follow the instructions on the Splunk documentation page
 [Set up authentication with token](https://docs.splunk.com/Documentation/Splunk/latest/Security/Setupauthenticationwithtokens).
 
 You might need to take extra steps to access your Splunk Cloud Platform deployment using the Splunk REST API. Details are available at
@@ -76,7 +76,7 @@ helm upgrade steadybit-extension-splunk-platform \
 
 ### Linux package
 
-Please use our [agent-linux.sh script](https://docs.steadybit.com/install-and-configure/install-agent/install-on-linux-hosts)
+Use our [agent-linux.sh script](https://docs.steadybit.com/install-and-configure/install-agent/install-on-linux-hosts)
 to install the extension on your Linux machine. The script will download the latest version of the extension and install
 it using the package manager.
 
@@ -84,7 +84,7 @@ After installing, configure the extension by editing `/etc/steadybit/extension-s
 
 ## Extension registration
 
-Make sure that the extension is registered with the agent. In most cases this is done automatically. Please refer to
+Make sure that the extension is registered with the agent. In most cases this is done automatically. See
 the [documentation](https://docs.steadybit.com/install-and-configure/install-agent/extension-registration) for more
 information about extension registration and how to verify.
 
