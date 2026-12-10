@@ -119,8 +119,8 @@ func (a *AlertCheckAction) Describe() action_kit_api.ActionDescription {
 			},
 			{
 				Name:         "stateCheckMode",
-				Label:        "State check mode",
-				Description:  new("How often should the observed state match the expectation?"),
+				Label:        "Check mode",
+				Description:  new("Should the step succeed if the expected state is observed at least once or all the time?"),
 				Type:         action_kit_api.ActionParameterTypeString,
 				DefaultValue: new(stateCheckModeAtLeastOnce),
 				Options: new([]action_kit_api.ParameterOption{
@@ -138,7 +138,7 @@ func (a *AlertCheckAction) Describe() action_kit_api.ActionDescription {
 			{
 				Name:         "failEarly",
 				Label:        "Fail early",
-				Description:  new("If enabled, the check fails as soon as a deviating state is observed. If disabled, the check keeps collecting events for the whole duration and only fails at the end of the step. Only affects the 'All the time' mode; 'At least once' can only be evaluated at the end of the step."),
+				Description:  new("If enabled, the check fails as soon as a deviating state is observed. If disabled, the check keeps collecting events for the whole duration and only fails at the end of the step. Only affects the \"All the time\" mode; \"At least once\" can only be evaluated at the end of the step."),
 				Type:         action_kit_api.ActionParameterTypeBoolean,
 				DefaultValue: new("true"),
 				Required:     new(false),
