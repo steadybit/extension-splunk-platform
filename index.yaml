@@ -9,6 +9,33 @@ entries:
           url: https://hub.steadybit.com
     apiVersion: v2
     appVersion: v1.0.31
+    created: "2026-12-28T15:58:35.647344669Z"
+    dependencies:
+    - name: extensionlib
+      repository: https://steadybit.github.io/helm-charts
+      version: ^1.7.0
+    description: Steadybit Splunk Cloud Platform and Splunk Enterprise extension Helm
+      chart for Kubernetes.
+    digest: e60123ee48c8a8e695fed0e0b030c04ae37576db367f95f7090365021019fa80
+    home: https://www.steadybit.com/
+    icon: https://steadybit-website-assets.s3.amazonaws.com/logo-symbol-transparent.png
+    maintainers:
+    - email: norbert@steadybit.com
+      name: bertschneider
+    name: steadybit-extension-splunk-platform
+    sources:
+    - https://github.com/steadybit/extension-splunk-platform
+    urls:
+    - https://github.com/steadybit/extension-splunk-platform/releases/download/steadybit-extension-splunk-platform-1.0.42/steadybit-extension-splunk-platform-1.0.42.tgz
+    version: 1.0.42
+  - annotations:
+      artifacthub.io/links: |-
+        - name: Steadybit website
+          url: https://www.steadybit.com
+        - name: Steadybit reliability hub
+          url: https://hub.steadybit.com
+    apiVersion: v2
+    appVersion: v1.0.31
     created: "2026-12-28T06:34:27.455247405Z"
     dependencies:
     - name: extensionlib
@@ -1183,4 +1210,4 @@ entries:
     urls:
     - https://github.com/steadybit/extension-splunk-platform/releases/download/steadybit-extension-splunk-platform-1.0.1/steadybit-extension-splunk-platform-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-28T06:34:27.455605153Z"
+generated: "2026-12-28T15:58:35.648029347Z"
